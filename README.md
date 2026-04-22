@@ -202,8 +202,8 @@ We appreciate your contributions!! Happy Coding!! 🤍
 ## Our Contributors 
 
 <div align="center">
-	<a href="https://github.com/Anupkjha2601/food-recipes-website/graphs/contributors">
-	  <img align="center" src="https://contrib.rocks/image?max=100&repo=Anupkjha2601/food-recipes-website" />
+	<a href="https://github.com/sanskruti3011/Food-Recipesss.git/graphs/contributors">
+	  <img align="center" src="https://contrib.rocks/image?max=100&repo=sanskruti3011/food-recipes-website" />
 	</a> 
 </div>
 <br><br>
